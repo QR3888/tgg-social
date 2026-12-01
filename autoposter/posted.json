@@ -251,5 +251,9 @@
  "blog2-2026-12-01-ig": {
   "at": "2026-12-01T08:01:13+00:00",
   "result_id": "18455718487122016"
+ },
+ "blog2-2026-12-01-fb": {
+  "at": "2026-12-01T08:01:00+00:00",
+  "result_id": "posted (log save failed; confirmed live on the Page by Claude)"
  }
 }
