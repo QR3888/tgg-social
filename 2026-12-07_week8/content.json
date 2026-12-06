@@ -1,0 +1,275 @@
+{
+ "week": 8,
+ "range": "Dec 7–11, 2026",
+ "folder": "2026-12-07_week8",
+ "template": "v2 (photo hook + blurred-photo slides)",
+ "note": "Statics only. The 20:00 Doha Reel slot is the faceless YouTube Short of the day (task 'TGG Shorts pickup').",
+ "posts": [
+  {
+   "type": "qotd",
+   "day": "mon",
+   "date": "2026-12-07",
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "photo": "Unsplash photo-1758876204245-ee540a3af69f (free Unsplash license)",
+   "hook_html": "10-hour day?<br>Is that <em>overtime?</em>",
+   "question": "A non-exempt employee works 10 hours on Monday and 6 hours a day Tuesday to Friday. Under the federal FLSA, how much overtime is owed?",
+   "question_html": "A non-exempt employee works <em>10 hours</em> Monday, then 6 hours a day Tue–Fri. FLSA overtime owed:",
+   "options": [
+    "2 hours at time-and-a-half",
+    "2 hours at double time",
+    "2 hours of comp time",
+    "None"
+   ],
+   "answer": "D",
+   "answerShort": "None.",
+   "explain": "Federal overtime is based on hours worked in the workweek, not in a single day. This week adds up to 34 hours, so nothing is over 40. A few states, like California, add daily overtime rules on top.",
+   "exam_tip": "Federal overtime = over 40 hours in a workweek. Long days alone don't trigger it.",
+   "source_short": "U.S. DOL, Fact Sheet #23 (FLSA overtime)",
+   "images": [
+    "mon_1_hook.jpg",
+    "mon_2_question.jpg",
+    "mon_3_answer.jpg"
+   ],
+   "hook_caption": "A 10-hour Monday feels like overtime. The FLSA does the math differently. ⏱️",
+   "topic_tag": "#FLSA",
+   "sources": [
+    [
+     "U.S. DOL Fact Sheet #23: Overtime Pay Requirements of the FLSA",
+     "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay"
+    ],
+    [
+     "U.S. DOL: Overtime Pay",
+     "https://www.dol.gov/agencies/whd/overtime"
+    ]
+   ],
+   "caption_instagram": "🧠 SHRM-CP & SCP Question of the Day\n\nA 10-hour Monday feels like overtime. The FLSA does the math differently. ⏱️\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #FLSA",
+   "caption_linkedin": "🧠 SHRM-CP & SCP Question of the Day\n\nA 10-hour Monday feels like overtime. The FLSA does the math differently. ⏱️\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: https://thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #FLSA",
+   "caption_facebook": "🧠 SHRM-CP & SCP Question of the Day\n\nA 10-hour Monday feels like overtime. The FLSA does the math differently. ⏱️\n\n👇 Comment A, B, C or D, then tap \"See more\" for the answer.\n\n.\n.\n.\n\n✅ Answer: D. None.\nFederal overtime is based on hours worked in the workweek, not in a single day. This week adds up to 34 hours, so nothing is over 40. A few states, like California, add daily overtime rules on top.\n\n📚 Practice more: https://thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #FLSA",
+   "alt_hook": "Photo hook slide: A 10-hour Monday feels like overtime. The FLSA does the math differently. ⏱️",
+   "alt_q": "SHRM-CP & SCP Question of the Day: A non-exempt employee works 10 hours on Monday and 6 hours a day Tuesday to Friday. Under the federal FLSA, how much overtime is owed?\nA. 2 hours at time-and-a-half\nB. 2 hours at double time\nC. 2 hours of comp time\nD. None",
+   "alt_a": "Answer: D. None. Federal overtime is based on hours worked in the workweek, not in a single day. This week adds up to 34 hours, so nothing is over 40. A few states, like California, add daily overtime rules on top. Exam tip: Federal overtime = over 40 hours in a workweek. Long days alone don't trigger it.",
+   "facebook_image": "mon_2_question.jpg",
+   "youtube_quiz": {
+    "question": "A non-exempt employee works 10 hours on Monday and 6 hours a day Tuesday to Friday. Under the federal FLSA, how much overtime is owed?",
+    "options": [
+     "2 hours at time-and-a-half",
+     "2 hours at double time",
+     "2 hours of comp time",
+     "None"
+    ],
+    "correct": "D",
+    "explanation": "Federal overtime is based on hours worked in the workweek, not in a single day. This week adds up to 34 hours, so nothing is over 40. A few states, like California, add daily overtime rules on top."
+   }
+  },
+  {
+   "type": "tip",
+   "day": "tue",
+   "date": "2026-12-08",
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "photo": "Unsplash photo-1758876201660-103984519266 (free Unsplash license)",
+   "hook_html": "Know your<br><em>numbers.</em>",
+   "title": "Know your headcount numbers",
+   "rows": [
+    [
+     "15",
+     "Title VII · ADA · GINA · PWFA"
+    ],
+    [
+     "20",
+     "ADEA · COBRA"
+    ],
+    [
+     "50",
+     "FMLA · ACA employer mandate"
+    ],
+    [
+     "100",
+     "WARN Act · EEO-1 report"
+    ]
+   ],
+   "foot_note": "Employee counts. Each law counts a little differently (e.g., ACA counts full-time equivalents).",
+   "images": [
+    "tue_1_hook.jpg",
+    "tue_2_tip.jpg"
+   ],
+   "hook_caption": "So many employment-law questions come down to one thing: how many employees? 🔢",
+   "body_caption": "15 → Title VII, ADA, GINA, PWFA\n20 → ADEA, COBRA\n50 → FMLA, ACA employer mandate\n100 → WARN Act, EEO-1 report\n\nCheck the headcount first, then the law.",
+   "topic_tag": "#EmploymentLaw",
+   "sources": [
+    [
+     "EEOC: Coverage (15 employees; 20 for ADEA)",
+     "https://www.eeoc.gov/employers/small-business/coverage"
+    ],
+    [
+     "U.S. DOL: COBRA (20+ employees)",
+     "https://www.dol.gov/general/topic/health-plans/cobra"
+    ],
+    [
+     "U.S. DOL Fact Sheet #28: FMLA (50 employees)",
+     "https://www.dol.gov/agencies/whd/fact-sheets/28-fmla"
+    ],
+    [
+     "IRS: Applicable Large Employers (50 FT + FTE)",
+     "https://www.irs.gov/affordable-care-act/employers/determining-if-an-employer-is-an-applicable-large-employer"
+    ],
+    [
+     "U.S. DOL: WARN Act (100 employees)",
+     "https://www.dol.gov/agencies/eta/layoffs/warn"
+    ],
+    [
+     "EEOC: EEO-1 (100 employees)",
+     "https://www.eeoc.gov/data/eeo-data-collections"
+    ]
+   ],
+   "caption_instagram": "💡 SHRM-CP & SCP Exam Tip\n\nSo many employment-law questions come down to one thing: how many employees? 🔢\n\n15 → Title VII, ADA, GINA, PWFA\n20 → ADEA, COBRA\n50 → FMLA, ACA employer mandate\n100 → WARN Act, EEO-1 report\n\nCheck the headcount first, then the law.\n\n💾 Save this for exam week.\n👇 Which number trips you up? Tell us in the comments.\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #EmploymentLaw",
+   "caption_facebook": "💡 SHRM-CP & SCP Exam Tip\n\nSo many employment-law questions come down to one thing: how many employees? 🔢\n\n15 → Title VII, ADA, GINA, PWFA\n20 → ADEA, COBRA\n50 → FMLA, ACA employer mandate\n100 → WARN Act, EEO-1 report\n\nCheck the headcount first, then the law.\n\n💾 Save this for exam week.\n👇 Which number trips you up? Tell us in the comments.\n\n📚 Practice more: https://thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #EmploymentLaw",
+   "caption_linkedin": "💡 SHRM-CP & SCP Exam Tip\n\nSo many employment-law questions come down to one thing: how many employees? 🔢\n\n15 → Title VII, ADA, GINA, PWFA\n20 → ADEA, COBRA\n50 → FMLA, ACA employer mandate\n100 → WARN Act, EEO-1 report\n\nCheck the headcount first, then the law.\n\n💾 Save this for exam week.\n👇 Which number trips you up? Tell us in the comments.\n\n📚 Practice more: https://thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #EmploymentLaw",
+   "facebook_image": "tue_2_tip.jpg",
+   "alt_hook": "Photo hook slide: So many employment-law questions come down to one thing: how many employees? 🔢",
+   "alt_body": "Exam tip, know your headcount numbers: 15+ employees: Title VII, ADA, GINA, PWFA. 20+: ADEA, COBRA. 50+: FMLA, ACA employer mandate. 100+: WARN Act, EEO-1 report. Each law counts a little differently."
+  },
+  {
+   "type": "qotd",
+   "day": "wed",
+   "date": "2026-12-09",
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "photo": "Unsplash photo-1758518730327-98070967caab (free Unsplash license)",
+   "hook_html": "Small office.<br>Is she <em>covered?</em>",
+   "question": "An employee has worked 14 months and 1,400 hours. Her site has 30 employees; the employer's other site, 60 miles away, has 25. Is she eligible for FMLA leave?",
+   "question_html": "14 months, 1,400 hours. Her site has <em>30</em> employees; another site <em>60 miles</em> away has 25. FMLA eligible?",
+   "options": [
+    "No: her site has under 50",
+    "Yes: 50+ within 75 miles",
+    "No: it must be within 50 miles",
+    "Only if the employer agrees"
+   ],
+   "answer": "B",
+   "answerShort": "Yes.",
+   "explain": "FMLA eligibility needs 12 months of service, 1,250 hours in the past 12 months, and 50+ employees within 75 miles of the worksite. 30 + 25 = 55 employees within 75 miles, so she qualifies.",
+   "exam_tip": "Don't stop at the headcount of one site. Count everyone within 75 miles.",
+   "source_short": "U.S. DOL, Fact Sheet #28 (FMLA)",
+   "images": [
+    "wed_1_hook.jpg",
+    "wed_2_question.jpg",
+    "wed_3_answer.jpg"
+   ],
+   "hook_caption": "Only 30 people in her office. Does that rule out FMLA? 🤔",
+   "topic_tag": "#FMLA",
+   "sources": [
+    [
+     "U.S. DOL Fact Sheet #28: The Family and Medical Leave Act",
+     "https://www.dol.gov/agencies/whd/fact-sheets/28-fmla"
+    ],
+    [
+     "29 CFR 825.110 / 825.111 (eligibility; 75-mile rule)",
+     "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-C/part-825"
+    ]
+   ],
+   "caption_instagram": "🧠 SHRM-CP & SCP Question of the Day\n\nOnly 30 people in her office. Does that rule out FMLA? 🤔\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #FMLA",
+   "caption_linkedin": "🧠 SHRM-CP & SCP Question of the Day\n\nOnly 30 people in her office. Does that rule out FMLA? 🤔\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: https://thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #FMLA",
+   "caption_facebook": "🧠 SHRM-CP & SCP Question of the Day\n\nOnly 30 people in her office. Does that rule out FMLA? 🤔\n\n👇 Comment A, B, C or D, then tap \"See more\" for the answer.\n\n.\n.\n.\n\n✅ Answer: B. Yes.\nFMLA eligibility needs 12 months of service, 1,250 hours in the past 12 months, and 50+ employees within 75 miles of the worksite. 30 + 25 = 55 employees within 75 miles, so she qualifies.\n\n📚 Practice more: https://thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #FMLA",
+   "alt_hook": "Photo hook slide: Only 30 people in her office. Does that rule out FMLA? 🤔",
+   "alt_q": "SHRM-CP & SCP Question of the Day: An employee has worked 14 months and 1,400 hours. Her site has 30 employees; the employer's other site, 60 miles away, has 25. Is she eligible for FMLA leave?\nA. No: her site has under 50\nB. Yes: 50+ within 75 miles\nC. No: it must be within 50 miles\nD. Only if the employer agrees",
+   "alt_a": "Answer: B. Yes. FMLA eligibility needs 12 months of service, 1,250 hours in the past 12 months, and 50+ employees within 75 miles of the worksite. 30 + 25 = 55 employees within 75 miles, so she qualifies. Exam tip: Don't stop at the headcount of one site. Count everyone within 75 miles.",
+   "facebook_image": "wed_2_question.jpg",
+   "youtube_quiz": {
+    "question": "An employee has worked 14 months and 1,400 hours. Her site has 30 employees; the employer's other site, 60 miles away, has 25. Is she eligible for FMLA leave?",
+    "options": [
+     "No: her site has under 50",
+     "Yes: 50+ within 75 miles",
+     "No: it must be within 50 miles",
+     "Only if the employer agrees"
+    ],
+    "correct": "B",
+    "explanation": "FMLA eligibility needs 12 months of service, 1,250 hours in the past 12 months, and 50+ employees within 75 miles of the worksite. 30 + 25 = 55 employees within 75 miles, so she qualifies."
+   }
+  },
+  {
+   "type": "stat",
+   "day": "thu",
+   "date": "2026-12-10",
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "photo": "Unsplash photo-1599145700916-a2eb64aac77f (free Unsplash license)",
+   "hook_html": "Would you<br><em>pass?</em>",
+   "big": "69%",
+   "stat_html": "of <em>SHRM-CP</em> candidates passed in the May–July 2026 window. For <em>SHRM-SCP</em>, it was 56%.",
+   "extra_html": "Testing now: Dec 1, 2026 – Feb 15, 2027.<br>Last day to apply: <b>Dec 24</b>.",
+   "images": [
+    "thu_1_hook.jpg",
+    "thu_2_stat.jpg"
+   ],
+   "hook_caption": "About 1 in 3 SHRM-CP candidates didn't pass last window. For the SCP, it was 44%. 📊",
+   "body_caption": "📈 May–July 2026 pass rates: SHRM-CP 69%, SHRM-SCP 56% (SHRM).\n🗓️ The winter window runs to Feb 15, 2027, and applications close Dec 24.",
+   "topic_tag": "#ExamPrep",
+   "sources": [
+    [
+     "SHRM: Exam Details and Fees (pass rates, testing windows)",
+     "https://www.shrm.org/credentials/certification/exam-options-fees"
+    ]
+   ],
+   "caption_instagram": "📊 SHRM-CP & SCP By the Numbers\n\nAbout 1 in 3 SHRM-CP candidates didn't pass last window. For the SCP, it was 44%. 📊\n\n📈 May–July 2026 pass rates: SHRM-CP 69%, SHRM-SCP 56% (SHRM).\n🗓️ The winter window runs to Feb 15, 2027, and applications close Dec 24.\n\n👇 Testing this window? Tell us your exam date in the comments.\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #ExamPrep",
+   "caption_facebook": "📊 SHRM-CP & SCP By the Numbers\n\nAbout 1 in 3 SHRM-CP candidates didn't pass last window. For the SCP, it was 44%. 📊\n\n📈 May–July 2026 pass rates: SHRM-CP 69%, SHRM-SCP 56% (SHRM).\n🗓️ The winter window runs to Feb 15, 2027, and applications close Dec 24.\n\n👇 Testing this window? Tell us your exam date in the comments.\n\n📚 Practice more: https://thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #ExamPrep",
+   "caption_linkedin": "📊 SHRM-CP & SCP By the Numbers\n\nAbout 1 in 3 SHRM-CP candidates didn't pass last window. For the SCP, it was 44%. 📊\n\n📈 May–July 2026 pass rates: SHRM-CP 69%, SHRM-SCP 56% (SHRM).\n🗓️ The winter window runs to Feb 15, 2027, and applications close Dec 24.\n\n👇 Testing this window? Tell us your exam date in the comments.\n\n📚 Practice more: https://thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #ExamPrep",
+   "facebook_image": "thu_2_stat.jpg",
+   "alt_hook": "Photo hook slide: About 1 in 3 SHRM-CP candidates didn't pass last window. For the SCP, it was 44%. 📊",
+   "alt_body": "69% of SHRM-CP candidates passed in the May–July 2026 window; SHRM-SCP 56%. Testing now Dec 1, 2026 to Feb 15, 2027; last day to apply Dec 24. Source: SHRM."
+  },
+  {
+   "type": "qotd",
+   "day": "fri",
+   "date": "2026-12-11",
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "photo": "Unsplash photo-1590649681928-4b179f773bd5 (free Unsplash license)",
+   "hook_html": "Will a raise<br>really <em>motivate?</em>",
+   "question": "Under Herzberg's two-factor theory, which of these is a hygiene factor?",
+   "question_html": "Under <em>Herzberg's</em> two-factor theory, which of these is a hygiene factor?",
+   "options": [
+    "Recognition",
+    "Achievement",
+    "Salary",
+    "Advancement"
+   ],
+   "answer": "C",
+   "answerShort": "Salary.",
+   "explain": "Hygiene factors (pay, policies, supervision, working conditions) prevent dissatisfaction but don't motivate on their own. Motivators like achievement, recognition and advancement drive satisfaction.",
+   "exam_tip": "Fixing pay stops complaints. It doesn't build motivation.",
+   "source_short": "Herzberg, \"One More Time: How Do You Motivate Employees?\" HBR",
+   "images": [
+    "fri_1_hook.jpg",
+    "fri_2_question.jpg",
+    "fri_3_answer.jpg"
+   ],
+   "hook_caption": "Pay raise = happy team? Herzberg would push back on that. 💸",
+   "topic_tag": "#Motivation",
+   "sources": [
+    [
+     "Herzberg, F. (1968/2003) One More Time: How Do You Motivate Employees? Harvard Business Review",
+     "https://hbr.org/2003/01/one-more-time-how-do-you-motivate-employees"
+    ]
+   ],
+   "caption_instagram": "🧠 SHRM-CP & SCP Question of the Day\n\nPay raise = happy team? Herzberg would push back on that. 💸\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #Motivation",
+   "caption_linkedin": "🧠 SHRM-CP & SCP Question of the Day\n\nPay raise = happy team? Herzberg would push back on that. 💸\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: https://thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #Motivation",
+   "caption_facebook": "🧠 SHRM-CP & SCP Question of the Day\n\nPay raise = happy team? Herzberg would push back on that. 💸\n\n👇 Comment A, B, C or D, then tap \"See more\" for the answer.\n\n.\n.\n.\n\n✅ Answer: C. Salary.\nHygiene factors (pay, policies, supervision, working conditions) prevent dissatisfaction but don't motivate on their own. Motivators like achievement, recognition and advancement drive satisfaction.\n\n📚 Practice more: https://thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #Motivation",
+   "alt_hook": "Photo hook slide: Pay raise = happy team? Herzberg would push back on that. 💸",
+   "alt_q": "SHRM-CP & SCP Question of the Day: Under Herzberg's two-factor theory, which of these is a hygiene factor?\nA. Recognition\nB. Achievement\nC. Salary\nD. Advancement",
+   "alt_a": "Answer: C. Salary. Hygiene factors (pay, policies, supervision, working conditions) prevent dissatisfaction but don't motivate on their own. Motivators like achievement, recognition and advancement drive satisfaction. Exam tip: Fixing pay stops complaints. It doesn't build motivation.",
+   "facebook_image": "fri_2_question.jpg",
+   "youtube_quiz": {
+    "question": "Under Herzberg's two-factor theory, which of these is a hygiene factor?",
+    "options": [
+     "Recognition",
+     "Achievement",
+     "Salary",
+     "Advancement"
+    ],
+    "correct": "C",
+    "explanation": "Hygiene factors (pay, policies, supervision, working conditions) prevent dissatisfaction but don't motivate on their own. Motivators like achievement, recognition and advancement drive satisfaction."
+   }
+  }
+ ]
+}
