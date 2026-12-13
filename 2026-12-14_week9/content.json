@@ -1,0 +1,268 @@
+{
+ "week": 9,
+ "range": "Dec 14–18, 2026",
+ "folder": "2026-12-14_week9",
+ "template": "v2 (photo hook + blurred-photo slides)",
+ "note": "Statics only. The 20:00 and 00:00 Doha Reel slots are the faceless YouTube Shorts (task 'TGG Shorts pickup').",
+ "posts": [
+  {
+   "type": "qotd",
+   "day": "mon",
+   "date": "2026-12-14",
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "photo": "Unsplash photo-1604881988758-f76ad2f7aac1 (free Unsplash license)",
+   "hook_html": "15-minute break.<br>Paid or <em>unpaid?</em>",
+   "question": "A non-exempt employee takes two 15-minute coffee breaks each day. Under the federal FLSA, how is that break time treated?",
+   "question_html": "A non-exempt employee takes two <em>15-minute</em> coffee breaks a day. Under the federal FLSA, that time is:",
+   "options": [
+    "Unpaid, since no work is done",
+    "Paid: counted as hours worked",
+    "Paid only if state law requires it",
+    "Unpaid if the employee clocks out"
+   ],
+   "answer": "B",
+   "answerShort": "Paid.",
+   "explain": "The FLSA doesn't require breaks. But short rest breaks (about 5 to 20 minutes) that an employer offers count as hours worked. Bona fide meal periods (usually 30+ minutes, fully off duty) can be unpaid.",
+   "exam_tip": "Short break = paid. A real meal break can be unpaid.",
+   "source_short": "U.S. DOL, 29 CFR 785.18–785.19",
+   "images": [
+    "mon_1_hook.jpg",
+    "mon_2_question.jpg",
+    "mon_3_answer.jpg"
+   ],
+   "hook_caption": "Most people guess “unpaid.” Federal law disagrees. ☕",
+   "topic_tag": "#FLSA",
+   "sources": [
+    [
+     "29 CFR 785.18 Rest (Cornell LII)",
+     "https://www.law.cornell.edu/cfr/text/29/785.18"
+    ],
+    [
+     "eCFR 29 CFR 785.18–785.19 Rest and meal periods",
+     "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-B/part-785/subpart-C/subject-group-ECFR3d1222debcd8ec6/section-785.18"
+    ]
+   ],
+   "caption_instagram": "🧠 SHRM-CP & SCP Question of the Day\n\nMost people guess “unpaid.” Federal law disagrees. ☕\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #FLSA",
+   "caption_linkedin": "🧠 SHRM-CP & SCP Question of the Day\n\nMost people guess “unpaid.” Federal law disagrees. ☕\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: https://thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #FLSA",
+   "caption_facebook": "🧠 SHRM-CP & SCP Question of the Day\n\nMost people guess “unpaid.” Federal law disagrees. ☕\n\n👇 Comment A, B, C or D, then tap \"See more\" for the answer.\n\n.\n.\n.\n\n✅ Answer: B. Paid.\nThe FLSA doesn't require breaks. But short rest breaks (about 5 to 20 minutes) that an employer offers count as hours worked. Bona fide meal periods (usually 30+ minutes, fully off duty) can be unpaid.\n\n📚 Practice more: https://thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #FLSA",
+   "alt_hook": "Photo hook slide: Most people guess “unpaid.” Federal law disagrees. ☕",
+   "alt_q": "SHRM-CP & SCP Question of the Day: A non-exempt employee takes two 15-minute coffee breaks each day. Under the federal FLSA, how is that break time treated?\nA. Unpaid, since no work is done\nB. Paid: counted as hours worked\nC. Paid only if state law requires it\nD. Unpaid if the employee clocks out",
+   "alt_a": "Answer: B. Paid. The FLSA doesn't require breaks. But short rest breaks (about 5 to 20 minutes) that an employer offers count as hours worked. Bona fide meal periods (usually 30+ minutes, fully off duty) can be unpaid. Exam tip: Short break = paid. A real meal break can be unpaid.",
+   "facebook_image": "mon_2_question.jpg",
+   "youtube_quiz": {
+    "question": "A non-exempt employee takes two 15-minute coffee breaks each day. Under the federal FLSA, how is that break time treated?",
+    "options": [
+     "Unpaid, since no work is done",
+     "Paid: counted as hours worked",
+     "Paid only if state law requires it",
+     "Unpaid if the employee clocks out"
+    ],
+    "correct": "B",
+    "explanation": "The FLSA doesn't require breaks. But short rest breaks (about 5 to 20 minutes) that an employer offers count as hours worked. Bona fide meal periods (usually 30+ minutes, fully off duty) can be unpaid."
+   }
+  },
+  {
+   "type": "tip",
+   "day": "tue",
+   "date": "2026-12-15",
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "photo": "Unsplash photo-1581090122319-8fab9528eaaa (free Unsplash license)",
+   "hook_html": "One injury.<br><em>Three</em> laws.",
+   "images": [
+    "tue_1_hook.jpg",
+    "tue_2_tip.jpg"
+   ],
+   "hook_caption": "A worker gets hurt on the job. Most people think “workers' comp” and stop there. The exam doesn't. 🩹",
+   "body_caption": "🏥 Workers' comp → medical care + wage replacement (state law)\n📅 FMLA → up to 12 weeks of job-protected leave, and it can run at the same time as the comp absence\n♿ ADA → if the injury is a disability, look at reasonable accommodation to get them back to work\n\nOne injury can trigger all three.",
+   "topic_tag": "#WorkersComp",
+   "sources": [
+    [
+     "29 CFR 825.702: FMLA interaction with workers' comp and the ADA (Cornell LII)",
+     "https://www.law.cornell.edu/cfr/text/29/825.702"
+    ],
+    [
+     "EEOC: The FMLA, the ADA and Title VII",
+     "https://www.eeoc.gov/laws/guidance/family-and-medical-leave-act-ada-and-title-vii-civil-rights-act-1964"
+    ],
+    [
+     "U.S. DOL ODEP: Employment laws, medical and disability-related leave",
+     "https://www.dol.gov/agencies/odep/publications/fact-sheets/employment-laws-medical-and-disability-related-leave"
+    ]
+   ],
+   "caption_instagram": "💡 SHRM-CP & SCP Exam Tip\n\nA worker gets hurt on the job. Most people think “workers' comp” and stop there. The exam doesn't. 🩹\n\n🏥 Workers' comp → medical care + wage replacement (state law)\n📅 FMLA → up to 12 weeks of job-protected leave, and it can run at the same time as the comp absence\n♿ ADA → if the injury is a disability, look at reasonable accommodation to get them back to work\n\nOne injury can trigger all three.\n\n💾 Save this for exam week.\n👇 Did you know all three can apply at once? Yes or no?\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #WorkersComp",
+   "caption_facebook": "💡 SHRM-CP & SCP Exam Tip\n\nA worker gets hurt on the job. Most people think “workers' comp” and stop there. The exam doesn't. 🩹\n\n🏥 Workers' comp → medical care + wage replacement (state law)\n📅 FMLA → up to 12 weeks of job-protected leave, and it can run at the same time as the comp absence\n♿ ADA → if the injury is a disability, look at reasonable accommodation to get them back to work\n\nOne injury can trigger all three.\n\n💾 Save this for exam week.\n👇 Did you know all three can apply at once? Yes or no?\n\n📚 Practice more: https://thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #WorkersComp",
+   "caption_linkedin": "💡 SHRM-CP & SCP Exam Tip\n\nA worker gets hurt on the job. Most people think “workers' comp” and stop there. The exam doesn't. 🩹\n\n🏥 Workers' comp → medical care + wage replacement (state law)\n📅 FMLA → up to 12 weeks of job-protected leave, and it can run at the same time as the comp absence\n♿ ADA → if the injury is a disability, look at reasonable accommodation to get them back to work\n\nOne injury can trigger all three.\n\n💾 Save this for exam week.\n👇 Did you know all three can apply at once? Yes or no?\n\n📚 Practice more: https://thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #WorkersComp",
+   "facebook_image": "tue_2_tip.jpg",
+   "alt_hook": "Photo hook slide: A worker gets hurt on the job. Most people think “workers' comp” and stop there. The exam doesn't. 🩹",
+   "alt_body": "Exam tip, one injury, three laws: Workers' comp (state law) covers medical care and wage replacement. FMLA gives up to 12 weeks of job-protected leave and can run at the same time as the workers' comp absence. ADA: if the injury is a disability, the employer must consider reasonable accommodation. They overlap; none replaces the others.",
+   "title_html": "One injury, <em>three</em> laws",
+   "rows": [
+    [
+     "Workers' comp",
+     "Medical care + wage replacement (state law)"
+    ],
+    [
+     "FMLA",
+     "Up to 12 weeks job-protected leave; can run at the same time"
+    ],
+    [
+     "ADA",
+     "If it's a disability: reasonable accommodation to return"
+    ]
+   ],
+   "foot_note": "FMLA needs an eligible employee and a covered employer. The laws overlap; none replaces the others."
+  },
+  {
+   "type": "qotd",
+   "day": "wed",
+   "date": "2026-12-16",
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "photo": "Unsplash photo-1738566061977-fdd59ca5b08e (free Unsplash license)",
+   "hook_html": "Turnover <em>doubled.</em><br>Now what?",
+   "question": "Turnover on one team is double the company average. As the HR manager, what should you do FIRST?",
+   "question_html": "Turnover on one team is <em>double</em> the company average. As HR, what do you do <em>first?</em>",
+   "options": [
+    "Ask leadership to approve raises",
+    "Dig into exit interviews and turnover data",
+    "Recommend replacing the team's manager",
+    "Launch a company-wide engagement survey"
+   ],
+   "answer": "B",
+   "answerShort": "Find the cause first.",
+   "explain": "Raises or a new manager are guesses until you know why people leave. A company-wide survey is too broad and slow for a one-team problem. Start with the data you already have: exit interviews, who left, when and why.",
+   "exam_tip": "On “first” questions, get the facts before you act. B beats D because it targets the actual problem.",
+   "source_short": "SHRM BASK: Evidence-Based Decision-Making; Employee Engagement & Retention",
+   "images": [
+    "wed_1_hook.jpg",
+    "wed_2_question.jpg",
+    "wed_3_answer.jpg"
+   ],
+   "hook_caption": "One team keeps losing people. Which move comes first? 🔍",
+   "topic_tag": "#EmployeeRetention",
+   "sources": [
+    [
+     "2026 SHRM BASK (Body of Applied Skills and Knowledge), PDF",
+     "https://admin-nhrma.shrm.org/sites/nhrma.shrm.org/files/SHRM%20BaSK%202026.pdf"
+    ]
+   ],
+   "caption_instagram": "🧠 SHRM-CP & SCP Question of the Day\n\nOne team keeps losing people. Which move comes first? 🔍\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #EmployeeRetention",
+   "caption_linkedin": "🧠 SHRM-CP & SCP Question of the Day\n\nOne team keeps losing people. Which move comes first? 🔍\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: https://thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #EmployeeRetention",
+   "caption_facebook": "🧠 SHRM-CP & SCP Question of the Day\n\nOne team keeps losing people. Which move comes first? 🔍\n\n👇 Comment A, B, C or D, then tap \"See more\" for the answer.\n\n.\n.\n.\n\n✅ Answer: B. Find the cause first.\nRaises or a new manager are guesses until you know why people leave. A company-wide survey is too broad and slow for a one-team problem. Start with the data you already have: exit interviews, who left, when and why.\n\n📚 Practice more: https://thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #EmployeeRetention",
+   "alt_hook": "Photo hook slide: One team keeps losing people. Which move comes first? 🔍",
+   "alt_q": "SHRM-CP & SCP Question of the Day: Turnover on one team is double the company average. As the HR manager, what should you do FIRST?\nA. Ask leadership to approve raises\nB. Dig into exit interviews and turnover data\nC. Recommend replacing the team's manager\nD. Launch a company-wide engagement survey",
+   "alt_a": "Answer: B. Find the cause first. Raises or a new manager are guesses until you know why people leave. A company-wide survey is too broad and slow for a one-team problem. Start with the data you already have: exit interviews, who left, when and why. Exam tip: On “first” questions, get the facts before you act. B beats D because it targets the actual problem.",
+   "facebook_image": "wed_2_question.jpg",
+   "youtube_quiz": {
+    "question": "Turnover on one team is double the company average. As the HR manager, what should you do FIRST?",
+    "options": [
+     "Ask leadership to approve raises",
+     "Dig into exit interviews and turnover data",
+     "Recommend replacing the team's manager",
+     "Launch a company-wide engagement survey"
+    ],
+    "correct": "B",
+    "explanation": "Raises or a new manager are guesses until you know why people leave. A company-wide survey is too broad and slow for a one-team problem. Start with the data you already have: exit interviews, who left, when and why."
+   }
+  },
+  {
+   "type": "stat",
+   "day": "thu",
+   "date": "2026-12-17",
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "photo": "Unsplash photo-1758611972036-cd42a3175aa6 (free Unsplash license)",
+   "hook_html": "The #1 EEOC<br>charge? <em>Retaliation.</em>",
+   "images": [
+    "thu_1_hook.jpg",
+    "thu_2_stat.jpg"
+   ],
+   "hook_caption": "Not race. Not sex. Not disability. The most common EEOC charge is retaliation. 📊",
+   "body_caption": "📈 61.6% of the 88,201 charges filed with the EEOC in fiscal year 2025 included a retaliation claim (EEOC data).\n⚖️ A good-faith complaint is protected, even if the original claim isn't proven. Punishing the complaint is its own violation.",
+   "topic_tag": "#Retaliation",
+   "sources": [
+    [
+     "EEOC press release: FY 2025 results (88,201 new charges)",
+     "https://www.eeoc.gov/newsroom/eeoc-highlights-record-breaking-results-agency-reports"
+    ],
+    [
+     "EEOC Enforcement and Litigation Statistics, Table E1a (FY 1997–FY 2025)",
+     "https://www.eeoc.gov/data/enforcement-and-litigation-statistics-0"
+    ],
+    [
+     "Summary of Table E1a FY 2025 (54,350 retaliation charges, 61.6%)",
+     "https://remotelaws.com/statistics/workplace-discrimination/"
+    ]
+   ],
+   "caption_instagram": "📊 SHRM-CP & SCP By the Numbers\n\nNot race. Not sex. Not disability. The most common EEOC charge is retaliation. 📊\n\n📈 61.6% of the 88,201 charges filed with the EEOC in fiscal year 2025 included a retaliation claim (EEOC data).\n⚖️ A good-faith complaint is protected, even if the original claim isn't proven. Punishing the complaint is its own violation.\n\n👇 Would you have guessed retaliation was #1? Yes or no?\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #Retaliation",
+   "caption_facebook": "📊 SHRM-CP & SCP By the Numbers\n\nNot race. Not sex. Not disability. The most common EEOC charge is retaliation. 📊\n\n📈 61.6% of the 88,201 charges filed with the EEOC in fiscal year 2025 included a retaliation claim (EEOC data).\n⚖️ A good-faith complaint is protected, even if the original claim isn't proven. Punishing the complaint is its own violation.\n\n👇 Would you have guessed retaliation was #1? Yes or no?\n\n📚 Practice more: https://thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #Retaliation",
+   "caption_linkedin": "📊 SHRM-CP & SCP By the Numbers\n\nNot race. Not sex. Not disability. The most common EEOC charge is retaliation. 📊\n\n📈 61.6% of the 88,201 charges filed with the EEOC in fiscal year 2025 included a retaliation claim (EEOC data).\n⚖️ A good-faith complaint is protected, even if the original claim isn't proven. Punishing the complaint is its own violation.\n\n👇 Would you have guessed retaliation was #1? Yes or no?\n\n📚 Practice more: https://thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #Retaliation",
+   "facebook_image": "thu_2_stat.jpg",
+   "alt_hook": "Photo hook slide: Not race. Not sex. Not disability. The most common EEOC charge is retaliation. 📊",
+   "alt_body": "61.6% of the 88,201 charges filed with the EEOC in fiscal year 2025 included a retaliation claim, more than disability, race or sex. A good-faith complaint is protected even if the original claim isn't proven. Source: EEOC.",
+   "big": "61.6%",
+   "stat_html": "of the 88,201 charges filed with the <em>EEOC</em> in FY 2025 included a <em>retaliation</em> claim.",
+   "extra_html": "More than disability, race or sex.<br>A good-faith complaint is protected, even if the original claim isn't proven.",
+   "source_short": "EEOC, FY 2025 charge statistics (Table E1a)"
+  },
+  {
+   "type": "qotd",
+   "day": "fri",
+   "date": "2026-12-18",
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "photo": "Unsplash photo-1573497620053-ea5300f94f21 (free Unsplash license)",
+   "hook_html": "Saturdays off<br>for <em>faith?</em>",
+   "question": "An employee asks for Saturdays off for religious reasons. Under Title VII, as clarified by Groff v. DeJoy (2023), the employer can deny the request only if accommodating it would cause:",
+   "question_html": "Saturdays off for religious reasons? After <em>Groff v. DeJoy</em>, an employer can say no only if it causes:",
+   "options": [
+    "More than a de minimis cost",
+    "Substantial increased costs",
+    "Complaints from coworkers",
+    "Any scheduling inconvenience"
+   ],
+   "answer": "B",
+   "answerShort": "Substantial increased costs.",
+   "explain": "In 2023 the Supreme Court dropped the old “more than de minimis” reading. Undue hardship now means substantial increased costs in relation to the business. Coworkers' dislike of the accommodation doesn't count, and options like voluntary shift swaps should be considered.",
+   "exam_tip": "“De minimis” is the old test. Since 2023: substantial increased costs.",
+   "source_short": "Groff v. DeJoy, 600 U.S. 447 (2023)",
+   "images": [
+    "fri_1_hook.jpg",
+    "fri_2_question.jpg",
+    "fri_3_answer.jpg"
+   ],
+   "hook_caption": "“Covering his shift is a hassle” used to be enough to say no. Not anymore. ⚖️",
+   "topic_tag": "#ReligiousAccommodation",
+   "sources": [
+    [
+     "Groff v. DeJoy, 600 U.S. 447 (2023), Cornell LII",
+     "https://www.law.cornell.edu/supremecourt/text/22-174"
+    ],
+    [
+     "SHRM: Supreme Court Fortifies Standard for Religious Accommodations",
+     "https://www.shrm.org/topics-tools/employment-law-compliance/supreme-court-sunday-sabbath-accommodation"
+    ]
+   ],
+   "caption_instagram": "🧠 SHRM-CP & SCP Question of the Day\n\n“Covering his shift is a hassle” used to be enough to say no. Not anymore. ⚖️\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #ReligiousAccommodation",
+   "caption_linkedin": "🧠 SHRM-CP & SCP Question of the Day\n\n“Covering his shift is a hassle” used to be enough to say no. Not anymore. ⚖️\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: https://thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #ReligiousAccommodation",
+   "caption_facebook": "🧠 SHRM-CP & SCP Question of the Day\n\n“Covering his shift is a hassle” used to be enough to say no. Not anymore. ⚖️\n\n👇 Comment A, B, C or D, then tap \"See more\" for the answer.\n\n.\n.\n.\n\n✅ Answer: B. Substantial increased costs.\nIn 2023 the Supreme Court dropped the old “more than de minimis” reading. Undue hardship now means substantial increased costs in relation to the business. Coworkers' dislike of the accommodation doesn't count, and options like voluntary shift swaps should be considered.\n\n📚 Practice more: https://thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #ReligiousAccommodation",
+   "alt_hook": "Photo hook slide: “Covering his shift is a hassle” used to be enough to say no. Not anymore. ⚖️",
+   "alt_q": "SHRM-CP & SCP Question of the Day: An employee asks for Saturdays off for religious reasons. Under Title VII, as clarified by Groff v. DeJoy (2023), the employer can deny the request only if accommodating it would cause:\nA. More than a de minimis cost\nB. Substantial increased costs\nC. Complaints from coworkers\nD. Any scheduling inconvenience",
+   "alt_a": "Answer: B. Substantial increased costs. In 2023 the Supreme Court dropped the old “more than de minimis” reading. Undue hardship now means substantial increased costs in relation to the business. Coworkers' dislike of the accommodation doesn't count, and options like voluntary shift swaps should be considered. Exam tip: “De minimis” is the old test. Since 2023: substantial increased costs.",
+   "facebook_image": "fri_2_question.jpg",
+   "youtube_quiz": {
+    "question": "An employee asks for Saturdays off for religious reasons. Under Title VII, as clarified by Groff v. DeJoy (2023), the employer can deny the request only if accommodating it would cause:",
+    "options": [
+     "More than a de minimis cost",
+     "Substantial increased costs",
+     "Complaints from coworkers",
+     "Any scheduling inconvenience"
+    ],
+    "correct": "B",
+    "explanation": "In 2023 the Supreme Court dropped the old “more than de minimis” reading. Undue hardship now means substantial increased costs in relation to the business. Coworkers' dislike of the accommodation doesn't count, and options like voluntary shift swaps should be considered."
+   }
+  }
+ ]
+}
