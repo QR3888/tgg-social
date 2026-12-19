@@ -1,0 +1,262 @@
+{
+ "week": 10,
+ "range": "Dec 21–25, 2026",
+ "folder": "2026-12-21_week10",
+ "template": "v2 (photo hook + blurred-photo slides), footer shrm.thegreygym.com",
+ "note": "Statics only. The 20:00 and 00:00 Doha Reel slots are the faceless YouTube Shorts (task 'TGG Shorts pickup').",
+ "posts": [
+  {
+   "type": "qotd",
+   "day": "mon",
+   "date": "2026-12-21",
+   "photo": "Unsplash photo-1714974528232-f62051870736 (free Unsplash license)",
+   "hook_html": "Called in for a<br><em>“quick chat”?</em>",
+   "question": "A unionized employee is called into a meeting with her manager that she reasonably believes could lead to discipline. Under the NLRA, what is she entitled to do?",
+   "question_html": "Under the NLRA, a <em>union</em> worker called to a meeting that could bring <em>discipline</em> can:",
+   "options": [
+    "Refuse to attend the meeting",
+    "Bring a lawyer of her choice",
+    "Ask for a union representative",
+    "Get the questions in writing first"
+   ],
+   "answer": "C",
+   "answerShort": "Ask for a union rep.",
+   "explain": "These are Weingarten rights. In an investigatory interview she reasonably believes could lead to discipline, a union-represented employee can ask for a union representative. The employer then waits for the rep, ends the interview, or lets her choose to go on without one.",
+   "exam_tip": "She has to ask. The employer doesn't have to offer.",
+   "source_short": "NLRB, Weingarten Rights; NLRB v. J. Weingarten (1975)",
+   "hook_caption": "Your manager wants a “quick chat” about what happened Friday. You're in a union. What are your rights? 🛡️",
+   "topic_tag": "#LaborRelations",
+   "sources": [
+    [
+     "NLRB: Weingarten Rights",
+     "https://www.nlrb.gov/about-nlrb/rights-we-protect/your-rights/weingarten-rights"
+    ],
+    [
+     "NLRB v. J. Weingarten, Inc., 420 U.S. 251 (1975)",
+     "https://www.govinfo.gov/content/pkg/USREPORTS-420/pdf/USREPORTS-420-251.pdf"
+    ]
+   ],
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "images": [
+    "mon_1_hook.jpg",
+    "mon_2_question.jpg",
+    "mon_3_answer.jpg"
+   ],
+   "facebook_image": "mon_2_question.jpg",
+   "caption_instagram": "🧠 SHRM-CP & SCP Question of the Day\n\nYour manager wants a “quick chat” about what happened Friday. You're in a union. What are your rights? 🛡️\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #LaborRelations",
+   "caption_facebook": "🧠 SHRM-CP & SCP Question of the Day\n\nYour manager wants a “quick chat” about what happened Friday. You're in a union. What are your rights? 🛡️\n\n👇 Comment A, B, C or D, then tap \"See more\" for the answer.\n\n.\n.\n.\n\n✅ Answer: C. Ask for a union rep.\nThese are Weingarten rights. In an investigatory interview she reasonably believes could lead to discipline, a union-represented employee can ask for a union representative. The employer then waits for the rep, ends the interview, or lets her choose to go on without one.\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #LaborRelations",
+   "caption_linkedin": "🧠 SHRM-CP & SCP Question of the Day\n\nYour manager wants a “quick chat” about what happened Friday. You're in a union. What are your rights? 🛡️\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #LaborRelations",
+   "alt_hook": "Photo hook slide: Your manager wants a “quick chat” about what happened Friday. You're in a union. What are your rights? 🛡️",
+   "alt_q": "SHRM-CP & SCP Question of the Day: A unionized employee is called into a meeting with her manager that she reasonably believes could lead to discipline. Under the NLRA, what is she entitled to do?\nA. Refuse to attend the meeting\nB. Bring a lawyer of her choice\nC. Ask for a union representative\nD. Get the questions in writing first",
+   "alt_a": "Answer: C. Ask for a union rep. These are Weingarten rights. In an investigatory interview she reasonably believes could lead to discipline, a union-represented employee can ask for a union representative. The employer then waits for the rep, ends the interview, or lets her choose to go on without one. Exam tip: She has to ask. The employer doesn't have to offer.",
+   "youtube_quiz": {
+    "question": "A unionized employee is called into a meeting with her manager that she reasonably believes could lead to discipline. Under the NLRA, what is she entitled to do?",
+    "options": [
+     "Refuse to attend the meeting",
+     "Bring a lawyer of her choice",
+     "Ask for a union representative",
+     "Get the questions in writing first"
+    ],
+    "correct": "C",
+    "explanation": "These are Weingarten rights. In an investigatory interview she reasonably believes could lead to discipline, a union-represented employee can ask for a union representative. The employer then waits for the rep, ends the interview, or lets her choose to go on without one."
+   }
+  },
+  {
+   "type": "tip",
+   "day": "tue",
+   "date": "2026-12-22",
+   "photo": "Unsplash photo-1609949886410-a62d9c96463b (free Unsplash license)",
+   "hook_html": "Office closed<br>for the <em>holidays?</em>",
+   "hook_caption": "The office shuts down for the holidays. Can you cut a salaried exempt employee's pay for those days? Usually not. 🎄",
+   "body_caption": "🗓️ Closed part of the week → pay the full salary. If they're ready and able to work, you can't deduct for days you shut down.\n📴 Closed the whole week, no work done → no salary required for that week.\n🏖️ Want them to use PTO? Allowed. You can dock their leave bank, not their salary.\n\nDocking the salary itself can put the exemption at risk.",
+   "cta_lines": "💾 Save this for exam week.\n👇 Your company over the holidays: open or closed?",
+   "title_html": "Holiday closure: <em>exempt</em> pay",
+   "rows": [
+    [
+     "Closed part of the week",
+     "Pay the full salary. No deductions for days you closed"
+    ],
+    [
+     "Closed the whole week",
+     "No work at all that week? No salary required"
+    ],
+    [
+     "Want them to use PTO?",
+     "Allowed: dock their leave bank, not their salary"
+    ]
+   ],
+   "foot_note": "FLSA salary-basis rule for exempt employees (29 CFR 541.602). Non-exempt staff are paid for hours worked. State law may add more.",
+   "topic_tag": "#FLSA",
+   "sources": [
+    [
+     "29 CFR 541.602 Salary basis (Cornell LII)",
+     "https://www.law.cornell.edu/cfr/text/29/541.602"
+    ],
+    [
+     "U.S. DOL Fact Sheet #70: Furloughs and other reductions in pay (exempt employees)",
+     "https://www.dol.gov/agencies/whd/fact-sheets/70-flsa-furloughs"
+    ],
+    [
+     "U.S. DOL elaws: deductions from exempt pay",
+     "https://webapps.dol.gov/elaws/whd/flsa/overtime/cr4.htm"
+    ]
+   ],
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "images": [
+    "tue_1_hook.jpg",
+    "tue_2_tip.jpg"
+   ],
+   "facebook_image": "tue_2_tip.jpg",
+   "caption_instagram": "💡 SHRM-CP & SCP Exam Tip\n\nThe office shuts down for the holidays. Can you cut a salaried exempt employee's pay for those days? Usually not. 🎄\n\n🗓️ Closed part of the week → pay the full salary. If they're ready and able to work, you can't deduct for days you shut down.\n📴 Closed the whole week, no work done → no salary required for that week.\n🏖️ Want them to use PTO? Allowed. You can dock their leave bank, not their salary.\n\nDocking the salary itself can put the exemption at risk.\n\n💾 Save this for exam week.\n👇 Your company over the holidays: open or closed?\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #FLSA",
+   "caption_facebook": "💡 SHRM-CP & SCP Exam Tip\n\nThe office shuts down for the holidays. Can you cut a salaried exempt employee's pay for those days? Usually not. 🎄\n\n🗓️ Closed part of the week → pay the full salary. If they're ready and able to work, you can't deduct for days you shut down.\n📴 Closed the whole week, no work done → no salary required for that week.\n🏖️ Want them to use PTO? Allowed. You can dock their leave bank, not their salary.\n\nDocking the salary itself can put the exemption at risk.\n\n💾 Save this for exam week.\n👇 Your company over the holidays: open or closed?\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #FLSA",
+   "caption_linkedin": "💡 SHRM-CP & SCP Exam Tip\n\nThe office shuts down for the holidays. Can you cut a salaried exempt employee's pay for those days? Usually not. 🎄\n\n🗓️ Closed part of the week → pay the full salary. If they're ready and able to work, you can't deduct for days you shut down.\n📴 Closed the whole week, no work done → no salary required for that week.\n🏖️ Want them to use PTO? Allowed. You can dock their leave bank, not their salary.\n\nDocking the salary itself can put the exemption at risk.\n\n💾 Save this for exam week.\n👇 Your company over the holidays: open or closed?\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #FLSA",
+   "alt_hook": "Photo hook slide: The office shuts down for the holidays. Can you cut a salaried exempt employee's pay for those days? Usually not. 🎄",
+   "alt_body": "Exam tip, exempt pay during a holiday closure: If the office closes for part of a week, pay the full salary; no deductions for days the employer closed when the employee is ready and able to work. If it closes for a whole week and no work is done, no salary is required that week. Employers may require exempt staff to use PTO, docking the leave bank but not the salary. Source: 29 CFR 541.602."
+  },
+  {
+   "type": "qotd",
+   "day": "wed",
+   "date": "2026-12-23",
+   "photo": "Unsplash photo-1758520144705-b39e11ff32e3 (free Unsplash license)",
+   "hook_html": "Fire him<br><em>today?</em>",
+   "question": "A manager wants to fire a six-year employee today for poor performance. The file has no warnings and no low reviews. What should HR do FIRST?",
+   "question_html": "A manager wants to fire a 6-year employee <em>today</em> for poor work. No warnings on file. HR's <em>first</em> step?",
+   "options": [
+    "Process it: employment is at-will",
+    "Review the facts with the manager",
+    "Put the employee on a PIP now",
+    "Refuse to allow the termination"
+   ],
+   "answer": "B",
+   "answerShort": "Get the facts first.",
+   "explain": "At-will doesn't mean risk-free. A sudden firing with nothing on file can look like a pretext for discrimination or retaliation. HR first checks the record, the timeline and how similar cases were handled, then advises.",
+   "exam_tip": "B beats C: a PIP may be the right next step, but only after you know the facts.",
+   "source_short": "SHRM BASK: Employee & Labor Relations; Risk Management",
+   "hook_caption": "Six years, zero warnings, and the manager wants them gone today. What's HR's first move? 🤔",
+   "topic_tag": "#EmployeeRelations",
+   "sources": [
+    [
+     "2026 SHRM BASK (Body of Applied Skills and Knowledge), PDF",
+     "https://admin-nhrma.shrm.org/sites/nhrma.shrm.org/files/SHRM%20BaSK%202026.pdf"
+    ]
+   ],
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "images": [
+    "wed_1_hook.jpg",
+    "wed_2_question.jpg",
+    "wed_3_answer.jpg"
+   ],
+   "facebook_image": "wed_2_question.jpg",
+   "caption_instagram": "🧠 SHRM-CP & SCP Question of the Day\n\nSix years, zero warnings, and the manager wants them gone today. What's HR's first move? 🤔\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #EmployeeRelations",
+   "caption_facebook": "🧠 SHRM-CP & SCP Question of the Day\n\nSix years, zero warnings, and the manager wants them gone today. What's HR's first move? 🤔\n\n👇 Comment A, B, C or D, then tap \"See more\" for the answer.\n\n.\n.\n.\n\n✅ Answer: B. Get the facts first.\nAt-will doesn't mean risk-free. A sudden firing with nothing on file can look like a pretext for discrimination or retaliation. HR first checks the record, the timeline and how similar cases were handled, then advises.\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #EmployeeRelations",
+   "caption_linkedin": "🧠 SHRM-CP & SCP Question of the Day\n\nSix years, zero warnings, and the manager wants them gone today. What's HR's first move? 🤔\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #EmployeeRelations",
+   "alt_hook": "Photo hook slide: Six years, zero warnings, and the manager wants them gone today. What's HR's first move? 🤔",
+   "alt_q": "SHRM-CP & SCP Question of the Day: A manager wants to fire a six-year employee today for poor performance. The file has no warnings and no low reviews. What should HR do FIRST?\nA. Process it: employment is at-will\nB. Review the facts with the manager\nC. Put the employee on a PIP now\nD. Refuse to allow the termination",
+   "alt_a": "Answer: B. Get the facts first. At-will doesn't mean risk-free. A sudden firing with nothing on file can look like a pretext for discrimination or retaliation. HR first checks the record, the timeline and how similar cases were handled, then advises. Exam tip: B beats C: a PIP may be the right next step, but only after you know the facts.",
+   "youtube_quiz": {
+    "question": "A manager wants to fire a six-year employee today for poor performance. The file has no warnings and no low reviews. What should HR do FIRST?",
+    "options": [
+     "Process it: employment is at-will",
+     "Review the facts with the manager",
+     "Put the employee on a PIP now",
+     "Refuse to allow the termination"
+    ],
+    "correct": "B",
+    "explanation": "At-will doesn't mean risk-free. A sudden firing with nothing on file can look like a pretext for discrimination or retaliation. HR first checks the record, the timeline and how similar cases were handled, then advises."
+   }
+  },
+  {
+   "type": "stat",
+   "day": "thu",
+   "date": "2026-12-24",
+   "photo": "Unsplash photo-1758520144750-dd3cbde6a689 (free Unsplash license)",
+   "hook_html": "Last day<br>to <em>apply.</em>",
+   "hook_caption": "Planning to test before Feb 15? Today is your last day to apply. ⏰",
+   "body_caption": "📅 Applications for the Dec 1, 2026 – Feb 15, 2027 testing window close tonight at 11:59 PM ET.\n💵 Standard fee: $399 for SHRM members, $499 for nonmembers.\n⏭️ Miss it, and the next window is in spring 2027.",
+   "cta_lines": "👇 Testing this window or next?",
+   "big": "TODAY",
+   "stat_html": "is the last day to apply for the SHRM&#8209;CP &amp; SCP <em>Dec 1 – Feb 15</em> testing window.",
+   "extra_html": "Applications close at 11:59 PM ET.<br>Standard fee: $399 SHRM members, $499 nonmembers.",
+   "source_short": "SHRM, Exam Options & Fees (Second Test Window)",
+   "topic_tag": "#SHRMCertification",
+   "sources": [
+    [
+     "SHRM: Exam Options & Fees (Second Test Window: Dec. 1, 2026 – Feb. 15, 2027; standard application period Sept. 1 – Dec. 24, 2026, 11:59 PM ET)",
+     "https://www.shrm.org/credentials/certification/exam-options-fees"
+    ]
+   ],
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "images": [
+    "thu_1_hook.jpg",
+    "thu_2_stat.jpg"
+   ],
+   "facebook_image": "thu_2_stat.jpg",
+   "caption_instagram": "📊 SHRM-CP & SCP By the Numbers\n\nPlanning to test before Feb 15? Today is your last day to apply. ⏰\n\n📅 Applications for the Dec 1, 2026 – Feb 15, 2027 testing window close tonight at 11:59 PM ET.\n💵 Standard fee: $399 for SHRM members, $499 for nonmembers.\n⏭️ Miss it, and the next window is in spring 2027.\n\n👇 Testing this window or next?\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #SHRMCertification",
+   "caption_facebook": "📊 SHRM-CP & SCP By the Numbers\n\nPlanning to test before Feb 15? Today is your last day to apply. ⏰\n\n📅 Applications for the Dec 1, 2026 – Feb 15, 2027 testing window close tonight at 11:59 PM ET.\n💵 Standard fee: $399 for SHRM members, $499 for nonmembers.\n⏭️ Miss it, and the next window is in spring 2027.\n\n👇 Testing this window or next?\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #SHRMCertification",
+   "caption_linkedin": "📊 SHRM-CP & SCP By the Numbers\n\nPlanning to test before Feb 15? Today is your last day to apply. ⏰\n\n📅 Applications for the Dec 1, 2026 – Feb 15, 2027 testing window close tonight at 11:59 PM ET.\n💵 Standard fee: $399 for SHRM members, $499 for nonmembers.\n⏭️ Miss it, and the next window is in spring 2027.\n\n👇 Testing this window or next?\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #SHRMCertification",
+   "alt_hook": "Photo hook slide: Planning to test before Feb 15? Today is your last day to apply. ⏰",
+   "alt_body": "Today, December 24, 2026, is the last day to apply for the SHRM-CP and SHRM-SCP December 1, 2026 to February 15, 2027 testing window. Applications close at 11:59 PM ET. Standard fee: $399 for SHRM members, $499 for nonmembers. Source: SHRM."
+  },
+  {
+   "type": "qotd",
+   "day": "fri",
+   "date": "2026-12-25",
+   "photo": "Unsplash photo-1622151834625-66296f9f0e96 (free Unsplash license)",
+   "hook_html": "Hard work.<br><em>No payoff?</em>",
+   "question": "An employee says: “I can hit my targets, but I don't believe the bonus will actually be paid.” In Vroom's expectancy theory, which element is weak?",
+   "question_html": "“I can hit my targets, but I doubt the bonus will be <em>paid</em>.” In <em>Vroom's</em> theory, what's weak?",
+   "options": [
+    "Expectancy",
+    "Valence",
+    "Equity",
+    "Instrumentality"
+   ],
+   "answer": "D",
+   "answerShort": "Instrumentality.",
+   "explain": "Instrumentality is the belief that performance will lead to the reward. She believes she can hit the target (expectancy) and wants the bonus (valence). What she doubts is the payout.",
+   "exam_tip": "Effort → performance = expectancy. Performance → reward = instrumentality. Equity is Adams, not Vroom.",
+   "source_short": "Vroom, Work and Motivation (1964); SHRM BASK",
+   "hook_caption": "Happy holidays from The Grey Gym 🎄 One quick motivation question before the leftovers.",
+   "topic_tag": "#Motivation",
+   "sources": [
+    [
+     "2026 SHRM BASK (Body of Applied Skills and Knowledge), PDF",
+     "https://admin-nhrma.shrm.org/sites/nhrma.shrm.org/files/SHRM%20BaSK%202026.pdf"
+    ],
+    [
+     "Expectancy theory (Vroom, 1964) overview",
+     "https://en.wikipedia.org/wiki/Expectancy_theory"
+    ]
+   ],
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "images": [
+    "fri_1_hook.jpg",
+    "fri_2_question.jpg",
+    "fri_3_answer.jpg"
+   ],
+   "facebook_image": "fri_2_question.jpg",
+   "caption_instagram": "🧠 SHRM-CP & SCP Question of the Day\n\nHappy holidays from The Grey Gym 🎄 One quick motivation question before the leftovers.\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #Motivation",
+   "caption_facebook": "🧠 SHRM-CP & SCP Question of the Day\n\nHappy holidays from The Grey Gym 🎄 One quick motivation question before the leftovers.\n\n👇 Comment A, B, C or D, then tap \"See more\" for the answer.\n\n.\n.\n.\n\n✅ Answer: D. Instrumentality.\nInstrumentality is the belief that performance will lead to the reward. She believes she can hit the target (expectancy) and wants the bonus (valence). What she doubts is the payout.\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #Motivation",
+   "caption_linkedin": "🧠 SHRM-CP & SCP Question of the Day\n\nHappy holidays from The Grey Gym 🎄 One quick motivation question before the leftovers.\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #Motivation",
+   "alt_hook": "Photo hook slide: Happy holidays from The Grey Gym 🎄 One quick motivation question before the leftovers.",
+   "alt_q": "SHRM-CP & SCP Question of the Day: An employee says: “I can hit my targets, but I don't believe the bonus will actually be paid.” In Vroom's expectancy theory, which element is weak?\nA. Expectancy\nB. Valence\nC. Equity\nD. Instrumentality",
+   "alt_a": "Answer: D. Instrumentality. Instrumentality is the belief that performance will lead to the reward. She believes she can hit the target (expectancy) and wants the bonus (valence). What she doubts is the payout. Exam tip: Effort → performance = expectancy. Performance → reward = instrumentality. Equity is Adams, not Vroom.",
+   "youtube_quiz": {
+    "question": "An employee says: “I can hit my targets, but I don't believe the bonus will actually be paid.” In Vroom's expectancy theory, which element is weak?",
+    "options": [
+     "Expectancy",
+     "Valence",
+     "Equity",
+     "Instrumentality"
+    ],
+    "correct": "D",
+    "explanation": "Instrumentality is the belief that performance will lead to the reward. She believes she can hit the target (expectancy) and wants the bonus (valence). What she doubts is the payout."
+   }
+  }
+ ]
+}
