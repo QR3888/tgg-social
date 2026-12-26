@@ -1,0 +1,263 @@
+{
+ "week": 11,
+ "range": "Dec 28, 2026 – Jan 1, 2027",
+ "folder": "2026-12-28_week11",
+ "template": "v2 (photo hook + blurred-photo slides), footer shrm.thegreygym.com",
+ "note": "Statics only. The 20:00 and 00:00 Doha Reel slots are the faceless YouTube Shorts (task 'TGG Shorts pickup').",
+ "posts": [
+  {
+   "type": "qotd",
+   "day": "mon",
+   "date": "2026-12-28",
+   "photo": "Unsplash photo-1772588627342-5ec373e236d8 (free Unsplash license)",
+   "hook_html": "W-2 season.<br>Know the <em>date?</em>",
+   "question": "Under IRS rules, by what date must employers generally give employees their Form W-2 for the prior year?",
+   "question_html": "Under IRS rules, employers must give employees their <em>Form W-2</em> by:",
+   "options": [
+    "December 31",
+    "January 31",
+    "February 28",
+    "April 15"
+   ],
+   "answer": "B",
+   "answerShort": "January 31.",
+   "explain": "Employees must get their W-2 copies by January 31, the same day Copy A is due to the SSA. If Jan 31 falls on a weekend, the date moves to the next business day, so 2026 W-2s are due Monday, Feb 1, 2027.",
+   "exam_tip": "April 15 is the employee's tax deadline, not the employer's W-2 deadline.",
+   "source_short": "IRS, General Instructions for Forms W-2 and W-3 (2026)",
+   "hook_caption": "January is W-2 month. Do you know the date your employees must have theirs in hand? 🧾",
+   "topic_tag": "#Payroll",
+   "sources": [
+    [
+     "IRS: General Instructions for Forms W-2 and W-3",
+     "https://www.irs.gov/instructions/iw2w3"
+    ],
+    [
+     "HRMorning: 2026 W-2s due Feb. 1, 2027 (Jan 31 is a Sunday)",
+     "https://www.hrmorning.com/news/w-2s-deadline-overtime-tips/"
+    ]
+   ],
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "images": [
+    "mon_1_hook.jpg",
+    "mon_2_question.jpg",
+    "mon_3_answer.jpg"
+   ],
+   "facebook_image": "mon_2_question.jpg",
+   "caption_instagram": "🧠 SHRM-CP & SCP Question of the Day\n\nJanuary is W-2 month. Do you know the date your employees must have theirs in hand? 🧾\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #Payroll",
+   "caption_facebook": "🧠 SHRM-CP & SCP Question of the Day\n\nJanuary is W-2 month. Do you know the date your employees must have theirs in hand? 🧾\n\n👇 Comment A, B, C or D, then tap \"See more\" for the answer.\n\n.\n.\n.\n\n✅ Answer: B. January 31.\nEmployees must get their W-2 copies by January 31, the same day Copy A is due to the SSA. If Jan 31 falls on a weekend, the date moves to the next business day, so 2026 W-2s are due Monday, Feb 1, 2027.\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #Payroll",
+   "caption_linkedin": "🧠 SHRM-CP & SCP Question of the Day\n\nJanuary is W-2 month. Do you know the date your employees must have theirs in hand? 🧾\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #Payroll",
+   "alt_hook": "Photo hook slide: January is W-2 month. Do you know the date your employees must have theirs in hand? 🧾",
+   "alt_q": "SHRM-CP & SCP Question of the Day: Under IRS rules, by what date must employers generally give employees their Form W-2 for the prior year?\nA. December 31\nB. January 31\nC. February 28\nD. April 15",
+   "alt_a": "Answer: B. January 31. Employees must get their W-2 copies by January 31, the same day Copy A is due to the SSA. If Jan 31 falls on a weekend, the date moves to the next business day, so 2026 W-2s are due Monday, Feb 1, 2027. Exam tip: April 15 is the employee's tax deadline, not the employer's W-2 deadline.",
+   "youtube_quiz": {
+    "question": "Under IRS rules, by what date must employers generally give employees their Form W-2 for the prior year?",
+    "options": [
+     "December 31",
+     "January 31",
+     "February 28",
+     "April 15"
+    ],
+    "correct": "B",
+    "explanation": "Employees must get their W-2 copies by January 31, the same day Copy A is due to the SSA. If Jan 31 falls on a weekend, the date moves to the next business day, so 2026 W-2s are due Monday, Feb 1, 2027."
+   }
+  },
+  {
+   "type": "tip",
+   "day": "tue",
+   "date": "2026-12-29",
+   "photo": "Unsplash photo-1581668181500-08c6a6e006f7 (free Unsplash license)",
+   "hook_html": "6 weeks to<br><em>exam day?</em>",
+   "hook_caption": "Testing before the window closes on Feb 15? Here's how to spend the next 6 weeks. 🗓️",
+   "body_caption": "1️⃣ Weeks 1–2: take a full practice test, then study your weakest areas first.\n2️⃣ Weeks 3–4: drill situational judgment every day. 54 of the 134 questions are workplace scenarios.\n3️⃣ Weeks 5–6: full timed tests. You get 3 hours 40 minutes of testing time, so practice the pace.",
+   "cta_lines": "💾 Save this for your study plan.\n👇 When's your exam date?",
+   "title_html": "Your last <em>6 weeks</em>",
+   "rows": [
+    [
+     "Weeks 1–2",
+     "Take a full practice test. Study your weakest areas first"
+    ],
+    [
+     "Weeks 3–4",
+     "Drill situational judgment daily: 54 of the 134 questions"
+    ],
+    [
+     "Weeks 5–6",
+     "Full timed tests: 3 h 40 min of testing time. Practice the pace"
+    ]
+   ],
+   "foot_note": "Current window: Dec 1, 2026 – Feb 15, 2027. Exam format per SHRM: 80 knowledge + 54 situational judgment items; 24 of the 134 are unscored.",
+   "topic_tag": "#SHRMExamPrep",
+   "sources": [
+    [
+     "SHRM: Exam Options & Fees (testing windows; 134 questions, 80 knowledge + 54 SJ, 3 h 40 min)",
+     "https://www.shrm.org/credentials/certification/exam-options-fees"
+    ],
+    [
+     "SHRM: SHRM-CP exam format",
+     "https://www.shrm.org/credentials/certification/shrm-cp"
+    ]
+   ],
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "images": [
+    "tue_1_hook.jpg",
+    "tue_2_tip.jpg"
+   ],
+   "facebook_image": "tue_2_tip.jpg",
+   "caption_instagram": "💡 SHRM-CP & SCP Exam Tip\n\nTesting before the window closes on Feb 15? Here's how to spend the next 6 weeks. 🗓️\n\n1️⃣ Weeks 1–2: take a full practice test, then study your weakest areas first.\n2️⃣ Weeks 3–4: drill situational judgment every day. 54 of the 134 questions are workplace scenarios.\n3️⃣ Weeks 5–6: full timed tests. You get 3 hours 40 minutes of testing time, so practice the pace.\n\n💾 Save this for your study plan.\n👇 When's your exam date?\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #SHRMExamPrep",
+   "caption_facebook": "💡 SHRM-CP & SCP Exam Tip\n\nTesting before the window closes on Feb 15? Here's how to spend the next 6 weeks. 🗓️\n\n1️⃣ Weeks 1–2: take a full practice test, then study your weakest areas first.\n2️⃣ Weeks 3–4: drill situational judgment every day. 54 of the 134 questions are workplace scenarios.\n3️⃣ Weeks 5–6: full timed tests. You get 3 hours 40 minutes of testing time, so practice the pace.\n\n💾 Save this for your study plan.\n👇 When's your exam date?\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #SHRMExamPrep",
+   "caption_linkedin": "💡 SHRM-CP & SCP Exam Tip\n\nTesting before the window closes on Feb 15? Here's how to spend the next 6 weeks. 🗓️\n\n1️⃣ Weeks 1–2: take a full practice test, then study your weakest areas first.\n2️⃣ Weeks 3–4: drill situational judgment every day. 54 of the 134 questions are workplace scenarios.\n3️⃣ Weeks 5–6: full timed tests. You get 3 hours 40 minutes of testing time, so practice the pace.\n\n💾 Save this for your study plan.\n👇 When's your exam date?\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #SHRMExamPrep",
+   "alt_hook": "Photo hook slide: Testing before the window closes on Feb 15? Here's how to spend the next 6 weeks. 🗓️",
+   "alt_body": "Exam tip, your last 6 weeks before the SHRM-CP or SHRM-SCP exam: Weeks 1–2, take a full practice test and study your weakest areas first. Weeks 3–4, drill situational judgment daily; 54 of the 134 questions are situational judgment items. Weeks 5–6, take full timed tests; testing time is 3 hours 40 minutes. Current window: Dec 1, 2026 to Feb 15, 2027. Source: SHRM."
+  },
+  {
+   "type": "qotd",
+   "day": "wed",
+   "date": "2026-12-30",
+   "photo": "Unsplash photo-1544717304-14d94551b7dc (free Unsplash license)",
+   "hook_html": "Just married.<br>Too <em>late</em> to add him?",
+   "question": "An employee got married on December 20, after open enrollment closed. She wants to add her new spouse to the company's group health plan. Under HIPAA special enrollment rules, what's the answer?",
+   "question_html": "She married Dec 20, after <em>open enrollment</em> closed. Can she add her spouse to the health plan?",
+   "options": [
+    "No, wait for next open enrollment",
+    "Yes, if she asks within 30 days",
+    "Yes, if she asks within 60 days",
+    "Only if he loses other coverage"
+   ],
+   "answer": "B",
+   "answerShort": "Yes, within 30 days.",
+   "explain": "Marriage is a HIPAA special enrollment event. The plan must give her at least 30 days to ask, and coverage starts no later than the first day of the month after the request.",
+   "exam_tip": "60 days is for losing Medicaid or CHIP. Marriage, birth and adoption get 30.",
+   "source_short": "U.S. DOL (EBSA); 29 CFR 2590.701-6",
+   "hook_caption": "New spouse, new year 💍 But open enrollment closed weeks ago. Can she still add him to her health plan?",
+   "topic_tag": "#EmployeeBenefits",
+   "sources": [
+    [
+     "U.S. DOL elaws: HIPAA special enrollment on marriage (at least 30 days; coverage by first of next month)",
+     "https://webapps.dol.gov/elaws/EBSA/health/employer/1C18.asp?1C17=N"
+    ],
+    [
+     "29 CFR 2590.701-6 Special enrollment periods (eCFR)",
+     "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XXV/subchapter-L/part-2590/subpart-B/section-2590.701-6"
+    ]
+   ],
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "images": [
+    "wed_1_hook.jpg",
+    "wed_2_question.jpg",
+    "wed_3_answer.jpg"
+   ],
+   "facebook_image": "wed_2_question.jpg",
+   "caption_instagram": "🧠 SHRM-CP & SCP Question of the Day\n\nNew spouse, new year 💍 But open enrollment closed weeks ago. Can she still add him to her health plan?\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #EmployeeBenefits",
+   "caption_facebook": "🧠 SHRM-CP & SCP Question of the Day\n\nNew spouse, new year 💍 But open enrollment closed weeks ago. Can she still add him to her health plan?\n\n👇 Comment A, B, C or D, then tap \"See more\" for the answer.\n\n.\n.\n.\n\n✅ Answer: B. Yes, within 30 days.\nMarriage is a HIPAA special enrollment event. The plan must give her at least 30 days to ask, and coverage starts no later than the first day of the month after the request.\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #EmployeeBenefits",
+   "caption_linkedin": "🧠 SHRM-CP & SCP Question of the Day\n\nNew spouse, new year 💍 But open enrollment closed weeks ago. Can she still add him to her health plan?\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #EmployeeBenefits",
+   "alt_hook": "Photo hook slide: New spouse, new year 💍 But open enrollment closed weeks ago. Can she still add him to her health plan?",
+   "alt_q": "SHRM-CP & SCP Question of the Day: An employee got married on December 20, after open enrollment closed. She wants to add her new spouse to the company's group health plan. Under HIPAA special enrollment rules, what's the answer?\nA. No, wait for next open enrollment\nB. Yes, if she asks within 30 days\nC. Yes, if she asks within 60 days\nD. Only if he loses other coverage",
+   "alt_a": "Answer: B. Yes, within 30 days. Marriage is a HIPAA special enrollment event. The plan must give her at least 30 days to ask, and coverage starts no later than the first day of the month after the request. Exam tip: 60 days is for losing Medicaid or CHIP. Marriage, birth and adoption get 30.",
+   "youtube_quiz": {
+    "question": "An employee got married on December 20, after open enrollment closed. She wants to add her new spouse to the company's group health plan. Under HIPAA special enrollment rules, what's the answer?",
+    "options": [
+     "No, wait for next open enrollment",
+     "Yes, if she asks within 30 days",
+     "Yes, if she asks within 60 days",
+     "Only if he loses other coverage"
+    ],
+    "correct": "B",
+    "explanation": "Marriage is a HIPAA special enrollment event. The plan must give her at least 30 days to ask, and coverage starts no later than the first day of the month after the request."
+   }
+  },
+  {
+   "type": "stat",
+   "day": "thu",
+   "date": "2026-12-31",
+   "photo": "Unsplash photo-1753351052046-8c6818304a4f (free Unsplash license)",
+   "hook_html": "Raise day is<br><em>tomorrow.</em>",
+   "hook_caption": "Tomorrow, 16 states raise their minimum wage. Quick exam check: which rate do you pay? 💵",
+   "body_caption": "📈 16 states raise their minimum wage on Jan 1, 2027 (Economic Policy Institute).\n⚖️ When federal, state and local minimums all apply, the employee gets the highest one.\n🏛️ The federal rate is still $7.25 an hour.",
+   "cta_lines": "👇 Is your state on the list?",
+   "big": "16",
+   "date_label": "JAN 1, 2027",
+   "stat_html": "states raise their <em>minimum wage</em> on Jan 1, 2027.",
+   "extra_html": "Federal, state and local rates all apply?<br>Pay the highest one. Federal stays $7.25.",
+   "source_short": "Economic Policy Institute (Dec 2026); U.S. DOL",
+   "topic_tag": "#MinimumWage",
+   "sources": [
+    [
+     "KTVU / FOX: 16 states boosting minimum wage in 2027 (EPI analysis, Dec 2026)",
+     "https://www.ktvu.com/news/16-states-boosting-minimum-wage"
+    ],
+    [
+     "U.S. DOL: State minimum wage laws (higher rate applies)",
+     "https://www.dol.gov/agencies/whd/minimum-wage/state"
+    ]
+   ],
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "images": [
+    "thu_1_hook.jpg",
+    "thu_2_stat.jpg"
+   ],
+   "facebook_image": "thu_2_stat.jpg",
+   "caption_instagram": "📊 SHRM-CP & SCP By the Numbers\n\nTomorrow, 16 states raise their minimum wage. Quick exam check: which rate do you pay? 💵\n\n📈 16 states raise their minimum wage on Jan 1, 2027 (Economic Policy Institute).\n⚖️ When federal, state and local minimums all apply, the employee gets the highest one.\n🏛️ The federal rate is still $7.25 an hour.\n\n👇 Is your state on the list?\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #MinimumWage",
+   "caption_facebook": "📊 SHRM-CP & SCP By the Numbers\n\nTomorrow, 16 states raise their minimum wage. Quick exam check: which rate do you pay? 💵\n\n📈 16 states raise their minimum wage on Jan 1, 2027 (Economic Policy Institute).\n⚖️ When federal, state and local minimums all apply, the employee gets the highest one.\n🏛️ The federal rate is still $7.25 an hour.\n\n👇 Is your state on the list?\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #MinimumWage",
+   "caption_linkedin": "📊 SHRM-CP & SCP By the Numbers\n\nTomorrow, 16 states raise their minimum wage. Quick exam check: which rate do you pay? 💵\n\n📈 16 states raise their minimum wage on Jan 1, 2027 (Economic Policy Institute).\n⚖️ When federal, state and local minimums all apply, the employee gets the highest one.\n🏛️ The federal rate is still $7.25 an hour.\n\n👇 Is your state on the list?\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #MinimumWage",
+   "alt_hook": "Photo hook slide: Tomorrow, 16 states raise their minimum wage. Quick exam check: which rate do you pay? 💵",
+   "alt_body": "16 states raise their minimum wage on January 1, 2027. When federal, state and local minimum wages all apply, the employee gets the highest rate. The federal minimum wage stays $7.25 an hour. Source: Economic Policy Institute; U.S. Department of Labor."
+  },
+  {
+   "type": "qotd",
+   "day": "fri",
+   "date": "2027-01-01",
+   "photo": "Unsplash photo-1579017308347-e53e0d2fc5e9 (free Unsplash license)",
+   "hook_html": "New year.<br>Better <em>goals?</em>",
+   "question": "According to Locke's goal-setting theory, which kind of goal usually leads to the highest performance?",
+   "question_html": "In <em>Locke's</em> goal-setting theory, which goals usually lead to the <em>best</em> performance?",
+   "options": [
+    "Easy and specific",
+    "Hard and vague",
+    "Specific and challenging",
+    "\"Just do your best\""
+   ],
+   "answer": "C",
+   "answerShort": "Specific and challenging.",
+   "explain": "Locke and Latham found that specific, challenging goals beat easy goals and vague \"do your best\" goals, as long as people accept the goal and get feedback on their progress.",
+   "exam_tip": "\"Do your best\" sounds motivating, but it's vague. Specific and challenging wins.",
+   "source_short": "Locke & Latham (2002), American Psychologist; SHRM BASK",
+   "hook_caption": "Happy New Year from The Grey Gym 🎉 Before you write those resolutions, one quick motivation question.",
+   "topic_tag": "#Motivation",
+   "sources": [
+    [
+     "Locke & Latham (2002), Building a practically useful theory of goal setting, American Psychologist 57(9)",
+     "https://doi.org/10.1037/0003-066X.57.9.705"
+    ]
+   ],
+   "time_et": "9:00 AM ET",
+   "time_doha": "17:00 Doha",
+   "images": [
+    "fri_1_hook.jpg",
+    "fri_2_question.jpg",
+    "fri_3_answer.jpg"
+   ],
+   "facebook_image": "fri_2_question.jpg",
+   "caption_instagram": "🧠 SHRM-CP & SCP Question of the Day\n\nHappy New Year from The Grey Gym 🎉 Before you write those resolutions, one quick motivation question.\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: link in bio\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #Motivation",
+   "caption_facebook": "🧠 SHRM-CP & SCP Question of the Day\n\nHappy New Year from The Grey Gym 🎉 Before you write those resolutions, one quick motivation question.\n\n👇 Comment A, B, C or D, then tap \"See more\" for the answer.\n\n.\n.\n.\n\n✅ Answer: C. Specific and challenging.\nLocke and Latham found that specific, challenging goals beat easy goals and vague \"do your best\" goals, as long as people accept the goal and get feedback on their progress.\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=facebook&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #Motivation",
+   "caption_linkedin": "🧠 SHRM-CP & SCP Question of the Day\n\nHappy New Year from The Grey Gym 🎉 Before you write those resolutions, one quick motivation question.\n\n👇 Comment A, B, C or D, then swipe ➡️ to check.\n\n📚 Practice more: https://shrm.thegreygym.com/?utm_source=linkedin&utm_medium=post\n\n#SHRMCP #SHRMSCP #HRCertification #HumanResources #SHRMExam #Motivation",
+   "alt_hook": "Photo hook slide: Happy New Year from The Grey Gym 🎉 Before you write those resolutions, one quick motivation question.",
+   "alt_q": "SHRM-CP & SCP Question of the Day: According to Locke's goal-setting theory, which kind of goal usually leads to the highest performance?\nA. Easy and specific\nB. Hard and vague\nC. Specific and challenging\nD. \"Just do your best\"",
+   "alt_a": "Answer: C. Specific and challenging. Locke and Latham found that specific, challenging goals beat easy goals and vague \"do your best\" goals, as long as people accept the goal and get feedback on their progress. Exam tip: \"Do your best\" sounds motivating, but it's vague. Specific and challenging wins.",
+   "youtube_quiz": {
+    "question": "According to Locke's goal-setting theory, which kind of goal usually leads to the highest performance?",
+    "options": [
+     "Easy and specific",
+     "Hard and vague",
+     "Specific and challenging",
+     "\"Just do your best\""
+    ],
+    "correct": "C",
+    "explanation": "Locke and Latham found that specific, challenging goals beat easy goals and vague \"do your best\" goals, as long as people accept the goal and get feedback on their progress."
+   }
+  }
+ ]
+}
